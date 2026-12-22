@@ -4,8 +4,8 @@
 <title>Deep link test</title>
 <body style="font-family:sans-serif;padding:16px">
 <p>Paste a deep link, then tap Open.</p>
-<input id="url" value="myapp://path" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font-size:1.2rem;padding:8px;box-sizing:border-box">
-<p><a id="go" href="myapp://path" style="font-size:2rem">Open</a></p>
+<input id="url" value="https://www.movesapp.com/blog/fit-at-forty-how-allison-built-her-strongest-self-with-moves" autocapitalize="off" autocorrect="off" spellcheck="false" style="width:100%;font-size:1.2rem;padding:8px;box-sizing:border-box">
+<p><a id="go" href="https://www.movesapp.com/blog/fit-at-forty-how-allison-built-her-strongest-self-with-moves" style="font-size:2rem">Open</a></p>
 <script>
 const url = document.getElementById('url'), go = document.getElementById('go');
 url.addEventListener('input', () => go.href = url.value.trim());
